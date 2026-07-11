@@ -1,0 +1,54 @@
+[
+  {
+    "id": "shadow-hsk1",
+    "title": "Basic Greetings",
+    "hskLevel": 1,
+    "description": "Essential greetings for everyday conversation.",
+    "sentences": [
+      {"chinese": "你好！", "pinyin": "Nǐ hǎo!", "english": "Hello!"},
+      {"chinese": "你好吗？", "pinyin": "Nǐ hǎo ma?", "english": "How are you?"},
+      {"chinese": "我很好，谢谢。", "pinyin": "Wǒ hěn hǎo, xièxie.", "english": "I'm fine, thank you."},
+      {"chinese": "你吃饭了吗？", "pinyin": "Nǐ chī fàn le ma?", "english": "Have you eaten?"},
+      {"chinese": "再见！", "pinyin": "Zàijiàn!", "english": "Goodbye!"}
+    ]
+  },
+  {
+    "id": "shadow-hsk2",
+    "title": "Family & Grandparents",
+    "hskLevel": 2,
+    "description": "Phrases for talking with grandparents and family.",
+    "sentences": [
+      {"chinese": "爷爷，我很想你。", "pinyin": "Yéye, wǒ hěn xiǎng nǐ.", "english": "Grandpa, I miss you a lot."},
+      {"chinese": "奶奶，你身体好吗？", "pinyin": "Nǎinai, nǐ shēntǐ hǎo ma?", "english": "Grandma, how is your health?"},
+      {"chinese": "祝你身体健康！", "pinyin": "Zhù nǐ shēntǐ jiànkāng!", "english": "Wishing you good health!"},
+      {"chinese": "我们一起去吃饭吧。", "pinyin": "Wǒmen yìqǐ qù chī fàn ba.", "english": "Let's go eat together."},
+      {"chinese": "我很高兴见到你。", "pinyin": "Wǒ hěn gāoxìng jiàn dào nǐ.", "english": "I'm happy to see you."},
+      {"chinese": "请多多保重。", "pinyin": "Qǐng duōduo bǎozhòng.", "english": "Please take good care of yourself."}
+    ]
+  },
+  {
+    "id": "shadow-hsk3",
+    "title": "Daily Conversation",
+    "hskLevel": 3,
+    "description": "Natural HSK 3 dialogues for intermediate learners.",
+    "sentences": [
+      {"chinese": "我觉得你说得很有道理。", "pinyin": "Wǒ juéde nǐ shuō de hěn yǒu dàolǐ.", "english": "I think what you said makes a lot of sense."},
+      {"chinese": "虽然很忙，但是我很开心。", "pinyin": "Suīrán hěn máng, dànshì wǒ hěn kāixīn.", "english": "Although I'm busy, I'm happy."},
+      {"chinese": "你应该多休息。", "pinyin": "Nǐ yīnggāi duō xiūxi.", "english": "You should rest more."},
+      {"chinese": "别担心，一切会好的。", "pinyin": "Bié dānxīn, yíqiè huì hǎo de.", "english": "Don't worry, everything will be fine."},
+      {"chinese": "我经常跟爷爷聊天。", "pinyin": "Wǒ jīngcháng gēn yéye liáotiān.", "english": "I often chat with my grandfather."}
+    ]
+  },
+  {
+    "id": "shadow-hsk4",
+    "title": "Expressing Feelings",
+    "hskLevel": 4,
+    "description": "More nuanced expressions for deeper conversations.",
+    "sentences": [
+      {"chinese": "我很珍惜和家人在一起的时光。", "pinyin": "Wǒ hěn zhēnxī hé jiārén zài yìqǐ de shíguāng.", "english": "I cherish time spent with family."},
+      {"chinese": "沟通是维持关系的关键。", "pinyin": "Gōutōng shì wéichí guānxi de guānjiàn.", "english": "Communication is key to maintaining relationships."},
+      {"chinese": "我希望你能理解我的想法。", "pinyin": "Wǒ xīwàng nǐ néng lǐjiě wǒ de xiǎngfǎ.", "english": "I hope you can understand my thoughts."},
+      {"chinese": "孝顺父母是中国人的传统。", "pinyin": "Xiàoshùn fùmǔ shì Zhōngguórén de chuántǒng.", "english": "Filial piety is a Chinese tradition."}
+    ]
+  }
+]
