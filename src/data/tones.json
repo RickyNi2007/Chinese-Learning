@@ -1,0 +1,22 @@
+[
+  {"id":"tone-ma1","syllable":"妈","pinyin":"mā","tone":1,"audioLabel":"mā (first tone — high flat)","hskLevel":1},
+  {"id":"tone-ma2","syllable":"麻","pinyin":"má","tone":2,"audioLabel":"má (second tone — rising)","hskLevel":1},
+  {"id":"tone-ma3","syllable":"马","pinyin":"mǎ","tone":3,"audioLabel":"mǎ (third tone — dip then rise)","hskLevel":1},
+  {"id":"tone-ma4","syllable":"骂","pinyin":"mà","tone":4,"audioLabel":"mà (fourth tone — falling)","hskLevel":1},
+  {"id":"tone-ba1","syllable":"八","pinyin":"bā","tone":1,"audioLabel":"bā (first tone)","hskLevel":1},
+  {"id":"tone-ba2","syllable":"拔","pinyin":"bá","tone":2,"audioLabel":"bá (second tone)","hskLevel":1},
+  {"id":"tone-ba3","syllable":"把","pinyin":"bǎ","tone":3,"audioLabel":"bǎ (third tone)","hskLevel":1},
+  {"id":"tone-ba4","syllable":"爸","pinyin":"bà","tone":4,"audioLabel":"bà (fourth tone)","hskLevel":1},
+  {"id":"tone-yi1","syllable":"一","pinyin":"yī","tone":1,"audioLabel":"yī (first tone)","hskLevel":1},
+  {"id":"tone-yi2","syllable":"姨","pinyin":"yí","tone":2,"audioLabel":"yí (second tone)","hskLevel":2},
+  {"id":"tone-yi3","syllable":"以","pinyin":"yǐ","tone":3,"audioLabel":"yǐ (third tone)","hskLevel":2},
+  {"id":"tone-yi4","syllable":"意","pinyin":"yì","tone":4,"audioLabel":"yì (fourth tone)","hskLevel":2},
+  {"id":"tone-shi1","syllable":"师","pinyin":"shī","tone":1,"audioLabel":"shī (first tone)","hskLevel":2},
+  {"id":"tone-shi2","syllable":"十","pinyin":"shí","tone":2,"audioLabel":"shí (second tone)","hskLevel":2},
+  {"id":"tone-shi3","syllable":"使","pinyin":"shǐ","tone":3,"audioLabel":"shǐ (third tone)","hskLevel":3},
+  {"id":"tone-shi4","syllable":"是","pinyin":"shì","tone":4,"audioLabel":"shì (fourth tone)","hskLevel":1},
+  {"id":"tone-bu4","syllable":"不","pinyin":"bù","tone":4,"audioLabel":"bù (fourth tone — normal)","hskLevel":1},
+  {"id":"tone-bu2","syllable":"不错","pinyin":"búcuò","tone":2,"audioLabel":"búcuò (不 tone change before 4th tone)","hskLevel":3},
+  {"id":"tone-hen3","syllable":"很","pinyin":"hěn","tone":3,"audioLabel":"hěn (third tone)","hskLevel":2},
+  {"id":"tone-xiang3","syllable":"想","pinyin":"xiǎng","tone":3,"audioLabel":"xiǎng (third tone — common HSK 2 word)","hskLevel":2}
+]

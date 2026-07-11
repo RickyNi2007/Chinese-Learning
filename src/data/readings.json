@@ -1,0 +1,34 @@
+[
+  {
+    "id": "read-hsk1",
+    "title": "Meeting a Friend",
+    "hskLevel": 1,
+    "chinese": "你好！我是小明。他是我的朋友。我们一起吃饭。",
+    "pinyin": "Nǐ hǎo! Wǒ shì Xiǎo Míng. Tā shì wǒ de péngyou. Wǒmen yìqǐ chī fàn.",
+    "english": "Hello! I am Xiao Ming. He is my friend. We eat together."
+  },
+  {
+    "id": "read-hsk2",
+    "title": "Visiting Grandparents",
+    "hskLevel": 2,
+    "chinese": "爷爷，我很想你。虽然我很忙，但是我想回家看你们。祝你身体健康！",
+    "pinyin": "Yéye, wǒ hěn xiǎng nǐ. Suīrán wǒ hěn máng, dànshì wǒ xiǎng huí jiā kàn nǐmen. Zhù nǐ shēntǐ jiànkāng!",
+    "english": "Grandpa, I miss you. Although I'm busy, I want to go home to see you. Wishing you good health!"
+  },
+  {
+    "id": "read-hsk3",
+    "title": "A Phone Call Home",
+    "hskLevel": 3,
+    "chinese": "奶奶，你身体怎么样？我觉得你应该多休息。别担心，我会经常联系你们。",
+    "pinyin": "Nǎinai, nǐ shēntǐ zěnmeyàng? Wǒ juéde nǐ yīnggāi duō xiūxi. Bié dānxīn, wǒ huì jīngcháng liánxì nǐmen.",
+    "english": "Grandma, how is your health? I think you should rest more. Don't worry, I will contact you often."
+  },
+  {
+    "id": "read-hsk4",
+    "title": "Family Traditions",
+    "hskLevel": 4,
+    "chinese": "我很珍惜和家人在一起的时光。沟通很重要，孝顺父母是中国人的传统。",
+    "pinyin": "Wǒ hěn zhēnxī hé jiārén zài yìqǐ de shíguāng. Gōutōng hěn zhòngyào, xiàoshùn fùmǔ shì Zhōngguórén de chuántǒng.",
+    "english": "I cherish time with family. Communication is important; filial piety is a Chinese tradition."
+  }
+]
