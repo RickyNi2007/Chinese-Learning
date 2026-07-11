@@ -1,27 +1,25 @@
 "use client";
 
-import { useSyncExternalStore } from "react";
+import { useEffect, useState } from "react";
 import { getDefaultProgress, loadProgress } from "./progress";
 import type { UserProgress } from "./types";
 
-function subscribe(callback: () => void) {
-  const handler = () => callback();
-  window.addEventListener("storage", handler);
-  window.addEventListener("chinese-learning-progress", handler);
-  return () => {
-    window.removeEventListener("storage", handler);
-    window.removeEventListener("chinese-learning-progress", handler);
-  };
-}
-
-function getSnapshot(): UserProgress {
-  return loadProgress();
-}
-
-function getServerSnapshot(): UserProgress {
-  return getDefaultProgress();
-}
-
 export function useProgress(): UserProgress {
-  return useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
+  const [progress, setProgress] = useState<UserProgress>(getDefaultProgress);
+
+  useEffect(() => {
+    // Load saved progress after mount to avoid server/client hydration mismatch
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- intentional: read localStorage once on mount
+    setProgress(loadProgress());
+
+    const refresh = () => setProgress(loadProgress());
+    window.addEventListener("storage", refresh);
+    window.addEventListener("chinese-learning-progress", refresh);
+    return () => {
+      window.removeEventListener("storage", refresh);
+      window.removeEventListener("chinese-learning-progress", refresh);
+    };
+  }, []);
+
+  return progress;
 }
